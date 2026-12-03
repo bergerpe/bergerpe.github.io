@@ -1,0 +1,55 @@
+---
+// Startseite in beiden Sprachen (src/pages/index.astro und src/pages/en/index.astro).
+import Base from '../layouts/Base.astro';
+import { ROUTES, type Lang } from '../i18n';
+
+const { lang } = Astro.props as { lang: Lang };
+const T = {
+  de: {
+    kicker: 'Amateurfunkstation · Salzburg',
+    title: 'Projekte rund um den Amateurfunk',
+    lead: 'Ich bin Peter Berger, Funkamateur mit dem Rufzeichen OE2PDR. Hier stelle ich Software, Anleitungen und Lernmaterial vor, die ich für den Funkbetrieb entwickle – frei zugänglich für alle, die sich für Amateurfunk interessieren.',
+    projects: [
+      { id: 'anyway', title: 'Anyway', status: 'Alpha', text: 'Programmiersoftware für das AnyTone AT-D890UV, die direkt im Browser läuft. Ein Assistent erstellt Kanäle, Zonen sowie DMR- und APRS-Einstellungen.' },
+      { id: 'aprs', title: 'APRS', status: 'In Vorbereitung', text: 'Grundlagen des Automatic Packet Reporting System, Einstellungen am Funkgerät und Hinweise für den Betrieb.' },
+      { id: 'exam', title: 'Prüfungstrainer', status: 'Geplant', text: 'Lernprogramm zur Vorbereitung auf die Amateurfunkprüfung in Österreich – mit Lernquiz und sichtbarem Lernfortschritt.' },
+      { id: 'about', title: 'Über mich', status: 'In Vorbereitung', text: 'Zur Person hinter dem Rufzeichen und zu weiteren Interessen.' },
+    ],
+  },
+  en: {
+    kicker: 'Amateur radio station · Salzburg, Austria',
+    title: 'Amateur radio projects',
+    lead: 'I am Peter Berger, a radio amateur with the call sign OE2PDR. On this site I present software, guides and learning material that I develop for amateur radio operation – freely available to everyone interested in amateur radio.',
+    projects: [
+      { id: 'anyway', title: 'Anyway', status: 'Alpha', text: 'Programming software for the AnyTone AT-D890UV that runs directly in the browser. A wizard creates channels, zones, and DMR and APRS settings.' },
+      { id: 'aprs', title: 'APRS', status: 'In preparation', text: 'Basics of the Automatic Packet Reporting System, radio settings and tips for operation.' },
+      { id: 'exam', title: 'Exam trainer', status: 'Planned', text: 'Learning program to prepare for the amateur radio exam in Austria – with a quiz and visible learning progress. In German.' },
+      { id: 'about', title: 'About me', status: 'In preparation', text: 'About the person behind the call sign and other interests.' },
+    ],
+  },
+} as const;
+const t = T[lang];
+---
+<Base page="home" title="OE2PDR">
+  <span class="label">{t.kicker}</span>
+  <h1>{t.title}</h1>
+  <p class="lead">{t.lead}</p>
+
+  <div class="grid">
+    {t.projects.map((p) => (
+      <a class="card project" href={ROUTES[p.id][lang]}>
+        <span class="label">{p.status}</span>
+        <h2>{p.title}</h2>
+        <p>{p.text}</p>
+      </a>
+    ))}
+  </div>
+</Base>
+
+<style>
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 0.9rem; margin-top: 2rem; }
+  .project { display: block; color: var(--text); text-decoration: none; transition: border-color 0.15s, background 0.15s; }
+  .project:hover { border-color: var(--accent-line); background: var(--accent-soft); }
+  .project h2 { margin: 0.35rem 0 0.4rem; font-size: 1.1rem; padding: 0; color: var(--accent); }
+  .project p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+</style>

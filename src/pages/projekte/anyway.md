@@ -1,5 +1,6 @@
 ---
 layout: ../../layouts/Page.astro
+page: anyway
 title: Anyway
 description: Anyway programmiert das AnyTone AT-D890UV direkt im Browser – ohne Installation, ohne Treiber.
 ---

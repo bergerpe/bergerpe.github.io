@@ -1,36 +1,40 @@
 ---
-// Rahmen jeder Seite wie bei Anyway: Seitenleiste mit Marke und Navigation, rechts der Inhalt.
+// Rahmen jeder Seite wie bei Anyway: Seitenleiste mit Marke, Navigation und Sprachwechsel, rechts der Inhalt.
 import '@fontsource-variable/jetbrains-mono/wght.css';
 import '../styles/global.css';
+import { LANGS, ROUTES, UI, langOf, other, type PageId } from '../i18n';
 
-interface Props { title: string; description?: string }
-const { title, description = 'Amateurfunkstation OE2PDR: Software, Anleitungen und Lernmaterial rund um den Amateurfunk.' } = Astro.props;
+interface Props { page: PageId; title: string; description?: string }
+const { page, title, description: desc } = Astro.props;
+const lang = langOf(Astro.url.pathname);
+const t = UI[lang];
+const description = desc ?? t.defaultDescription;
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
-const groups = [
-  { label: 'Übersicht', pages: [{ href: '/', label: 'Start' }] },
-  { label: 'Projekte', pages: [
-    { href: '/projekte/anyway/', label: 'Anyway' },
-    { href: '/aprs/', label: 'APRS' },
-    { href: '/pruefung/', label: 'Prüfungstrainer' },
-  ] },
-  { label: 'Person', pages: [{ href: '/ueber-mich/', label: 'Über mich' }] },
+const groups: { label: string; pages: PageId[] }[] = [
+  { label: t.groups.overview, pages: ['home'] },
+  { label: t.groups.projects, pages: ['anyway', 'aprs', 'exam'] },
+  { label: t.groups.person, pages: ['about'] },
 ];
-const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(href.replace(/\/$/, '')));
+const href = (id: PageId) => ROUTES[id][lang];
+const active = (id: PageId) => (ROUTES[id][lang].replace(/\/$/, '') || '/') === path;
+const alt = other(lang);
 ---
 <!doctype html>
-<html lang="de">
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title === 'OE2PDR' ? 'OE2PDR – Amateurfunk' : `${title} · OE2PDR`}</title>
+    <title>{page === 'home' ? t.homeTitle : `${title} · OE2PDR`}</title>
     <meta name="description" content={description} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <link rel="canonical" href={new URL(ROUTES[page][lang], Astro.site)} />
+    {LANGS.map((l) => <link rel="alternate" hreflang={l} href={new URL(ROUTES[page][l], Astro.site)} />)}
+    <link rel="alternate" hreflang="x-default" href={new URL(ROUTES[page].de, Astro.site)} />
   </head>
   <body>
     <div class="shell">
       <aside>
-        <a class="brand" href="/">
+        <a class="brand" href={href('home')}>
           <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
             <rect x="8" y="9" width="16" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="2.2" />
             <path d="M19 9V2" stroke="var(--accent-line)" stroke-width="2.6" stroke-linecap="round" />
@@ -38,17 +42,18 @@ const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(
           </svg>
           <div>
             <strong>OE2PDR</strong>
-            <span class="label">Amateurfunk</span>
+            <span class="label">{t.tagline}</span>
           </div>
         </a>
-        <nav aria-label="Hauptnavigation">
+        <nav aria-label={t.navLabel}>
           {groups.map((g) => (
             <>
               <span class="label section">{g.label}</span>
-              {g.pages.map((p) => <a href={p.href} aria-current={active(p.href) ? 'page' : undefined}>{p.label}</a>)}
+              {g.pages.map((id) => <a href={href(id)} aria-current={active(id) ? 'page' : undefined}>{t.pages[id]}</a>)}
             </>
           ))}
         </nav>
+        <a class="lang" href={ROUTES[page][alt]} hreflang={alt} lang={alt}>{t.switchTo}</a>
       </aside>
 
       <div class="main">
@@ -57,8 +62,8 @@ const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(
         </main>
         <footer>
           <span>© {new Date().getFullYear()} Peter Berger, OE2PDR</span>
-          <a href="/impressum/">Impressum</a>
-          <a href="/datenschutz/">Datenschutz</a>
+          <a href={href('legal')}>{t.pages.legal}</a>
+          <a href={href('privacy')}>{t.pages.privacy}</a>
         </footer>
       </div>
     </div>
@@ -95,6 +100,11 @@ const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(
   nav .section { padding: 1.1rem 0.9rem 0.35rem; }
   nav .section:first-child { padding-top: 0; }
 
+  .lang {
+    display: inline-block; margin: 1.6rem 0.9rem 0; padding: 0.3em 0.7em; font-size: 0.8rem;
+    border: 1px solid var(--border); border-radius: var(--radius); color: var(--muted); text-decoration: none;
+  }
+  .lang:hover { border-color: var(--accent-line); color: var(--accent); }
   .main { display: flex; flex-direction: column; min-width: 0; }
   main { width: 100%; max-width: calc(var(--read) + 3rem); padding: 2.4rem 1.5rem 2rem; }
   footer {
@@ -110,6 +120,8 @@ const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(
     .brand { padding: 0 0 0.6rem; }
     nav { flex-direction: row; flex-wrap: wrap; gap: 0.2rem 0.4rem; }
     nav .section { display: none; }
+    aside { position: relative; }
+    .lang { position: absolute; top: 0.8rem; right: 16px; margin: 0; }
     nav a { border-left: 0; border-bottom: 2px solid transparent; border-radius: 0; padding: 0.3em 0.4em; }
     nav a[aria-current='page'] { border-bottom-color: var(--accent-line); background: none; }
     main { padding: 1.6rem 16px 1.5rem; }

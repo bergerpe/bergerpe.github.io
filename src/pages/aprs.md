@@ -1,5 +1,6 @@
 ---
 layout: ../layouts/Page.astro
+page: aprs
 title: APRS
 ---
 

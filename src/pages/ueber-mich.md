@@ -1,5 +1,6 @@
 ---
 layout: ../layouts/Page.astro
+page: about
 title: Über mich
 ---
 

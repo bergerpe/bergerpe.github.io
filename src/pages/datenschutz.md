@@ -1,5 +1,6 @@
 ---
 layout: ../layouts/Page.astro
+page: privacy
 title: Datenschutz
 description: Datenschutzerklärung für www.oe2pdr.org und Anyway.
 ---

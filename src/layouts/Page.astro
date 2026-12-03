@@ -1,9 +1,10 @@
 ---
-// Layout für Markdown-Seiten: im Kopf der .md-Datei `layout`, `title` und optional `description` angeben.
+// Layout für Markdown-Seiten. Im Kopf der .md-Datei: `layout`, `page` (Kennung aus src/i18n.ts), `title`,
+// optional `description`. Die Sprache ergibt sich aus dem Pfad (/en/ = Englisch).
 import Base from './Base.astro';
 const { frontmatter } = Astro.props;
 ---
-<Base title={frontmatter.title} description={frontmatter.description}>
+<Base page={frontmatter.page} title={frontmatter.title} description={frontmatter.description}>
   <article>
     <slot />
   </article>

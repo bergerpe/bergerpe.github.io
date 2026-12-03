@@ -1,5 +1,6 @@
 ---
 layout: ../layouts/Page.astro
+page: legal
 title: Impressum
 description: Impressum und Offenlegung gemäß § 25 Mediengesetz.
 ---
