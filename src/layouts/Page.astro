@@ -1,0 +1,10 @@
+---
+// Layout für Markdown-Seiten: im Kopf der .md-Datei `layout`, `title` und optional `description` angeben.
+import Base from './Base.astro';
+const { frontmatter } = Astro.props;
+---
+<Base title={frontmatter.title} description={frontmatter.description}>
+  <article>
+    <slot />
+  </article>
+</Base>
