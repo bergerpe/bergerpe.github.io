@@ -10,14 +10,11 @@ description: Anyway programs the AnyTone AT-D890UV directly in the browser – n
 # Anyway
 
 Programming software for the **AnyTone AT-D890UV** that runs in the browser – on Linux, macOS and Windows, with no
-installation and no drivers. A wizard guides you in a few steps to a complete amateur radio configuration and
+installation and no drivers. The app is available in English and German. A wizard guides you in a few steps to a complete amateur radio configuration and
 writes it to the radio.
 
 <a class="button primary" href="https://anyway.oe2pdr.org">Open Anyway</a>
 <a class="button secondary" href="https://github.com/bergerpe/anyway">Source code on GitHub</a>
-
-<p class="note"><strong>Please note:</strong> The user interface of Anyway is currently available in German only.
-The guide below explains every step in English, using the German labels as they appear in the app.</p>
 
 <p class="note"><strong>Alpha version.</strong> Reading and writing work and have been tested on the radio. Before
 every write, Anyway saves the previous state as an undo file. Use at your own risk; feedback and bug reports are
@@ -49,35 +46,35 @@ very welcome.</p>
 ### 2. Connect
 
 1. Connect the radio with the cable and switch it on.
-2. In Anyway, click **„Mit Kabel verbinden“** (connect with cable) at the top right.
+2. In Anyway, click **Connect with cable** at the top right.
 3. Select **STM32 Virtual ComPort** in the dialog.
 
 ### 3. Back up first
 
-Under **Gerät → Sicherung** (device → backup), Anyway reads the entire memory and saves it as a file. Keep this file
+Under **Radio → Backup**, Anyway reads the entire memory and saves it as a file. Keep this file
 in a safe place; it lets you return to the previous state.
 
 ### 4. Configure with the wizard
 
-Under **Kanäle & Zonen** (channels & zones), the wizard asks step by step:
+Under **Channels & zones**, the wizard asks step by step:
 
-1. **Rufzeichen** (call sign) – determines country and band plan.
-2. **Standort** (location) – locator, place or position; determines which repeaters are considered.
-3. **Betriebsarten** (modes) – FM, DMR (with DMR ID).
-4. **Zusatzfunktionen** (extras) – simplex, APRS, PMR446, your own hotspot.
-5. **Repeater** – choose a radius or regions on the map.
-6. **Sprechgruppen** (talk groups) – a suggestion for your country; change the order with the arrows,
-   „Trennen“ (disconnect, 4000) stays at the top.
-7. **Zonen** (zones) – remove and reorder.
-8. **Ergebnis** (result) – review and **write to the radio**. Anyway asks for confirmation first and creates an undo
+1. **About you** – your call sign determines country and band plan.
+2. **Location** – locator or position; determines which repeaters are considered.
+3. **Modes** – FM, DMR (with DMR ID).
+4. **Extras** – simplex, APRS, PMR446, your own hotspot.
+5. **Repeaters** – choose a radius or regions on the map.
+6. **Talk groups** – a suggestion for your country; change the order with the arrows, "Disconnect" (4000)
+   stays at the top.
+7. **Zones** – remove and reorder.
+8. **Result** – review and **write to the radio**. Anyway asks for confirmation first and creates an undo
    file.
 
 After writing, the radio restarts. Connect again afterwards – Anyway then checks that everything arrived.
 
 ### 5. Set up a hotspot
 
-If you choose a **duplex hotspot**, Anyway creates two channels: **0002 „Hotspot TS1“** (national group, Europe,
-worldwide) and **0003 „Hotspot TS2“** (local group of your state). On the hotspot (Pi-Star or MMDVM), use:
+If you choose a **duplex hotspot**, Anyway creates two channels: **0002 "Hotspot TS1"** (national group, Europe,
+worldwide) and **0003 "Hotspot TS2"** (local group of your state). On the hotspot (Pi-Star or MMDVM), use:
 
 ```ini
 [General]

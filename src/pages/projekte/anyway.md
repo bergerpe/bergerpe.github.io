@@ -10,7 +10,7 @@ description: Anyway programmiert das AnyTone AT-D890UV direkt im Browser – ohn
 # Anyway
 
 Programmiersoftware für das **AnyTone AT-D890UV**, die im Browser läuft – unter Linux, macOS und Windows, ohne
-Installation und ohne Treiber. Ein Assistent führt in wenigen Schritten zu einer fertigen Konfiguration für den
+Installation und ohne Treiber. Die App gibt es auf Deutsch und Englisch. Ein Assistent führt in wenigen Schritten zu einer fertigen Konfiguration für den
 Amateurfunk und schreibt sie ins Funkgerät.
 
 <a class="button primary" href="https://anyway.oe2pdr.org">Anyway öffnen</a>
