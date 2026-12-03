@@ -3,8 +3,10 @@ layout: ../layouts/Page.astro
 title: Prüfungstrainer
 ---
 
+<span class="label">In Vorbereitung</span>
+
 # Prüfungstrainer
 
-Hier entsteht ein Lernprogramm für die Amateurfunkprüfung in Österreich – mit Lernquiz, Fortschritt und ein bisschen Spiel.
+Hier entsteht ein Lernprogramm zur Vorbereitung auf die Amateurfunkprüfung in Österreich. Geplant sind ein Lernquiz zu allen Prüfungsgebieten und eine übersichtliche Anzeige des Lernfortschritts.
 
-Schau bald wieder vorbei.
+<p class="note">Diese Seite befindet sich im Aufbau.</p>

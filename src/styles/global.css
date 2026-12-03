@@ -1,58 +1,101 @@
-/* Schlicht, gut lesbar, hell und dunkel. Keine externen Schriften (Datenschutz): Systemschriften. */
+/*
+ * Gestaltung angelehnt an Anyway: Orange als Akzent, JetBrains Mono für Überschriften, Navigation und Bezeichnungen,
+ * Seitenleiste links. Längere Texte in der Systemschrift, damit sie gut lesbar bleiben. Die Schrift liegt auf der
+ * eigenen Seite (Fontsource), es wird nichts von fremden Servern geladen.
+ */
 :root {
-  --bg: #fbfaf7;
-  --surface: #ffffff;
-  --text: #1d2321;
-  --muted: #5b6662;
-  --line: #e3e0d8;
-  --accent: #0b5d4b;
-  --accent-soft: #e2f0eb;
-  --warn-soft: #fff4dc;
-  --radius: 12px;
-  --max: 46rem;
-  color-scheme: light;
+  --bg: #ffffff;
+  --panel: #f6f7f9;
+  --text: #0b0d10;
+  --muted: #5b636e;
+  --border: #d8dce1;
+  --accent: #c2410c;        /* Text, Knöpfe – kontraststark auf Weiß */
+  --accent-line: #f97316;   /* Linien, Markierungen */
+  --accent-text: #ffffff;
+  --accent-soft: #fff4ec;
+  --note-bg: #fff8f1;
+  --note-border: #f5c9a6;
+  --radius: 6px;
+  --mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', monospace;
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, Ubuntu, 'Noto Sans', sans-serif;
+  --read: 44rem;
+
+  font: 16px/1.65 var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  color-scheme: light dark;
 }
+
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #121615;
-    --surface: #1a201e;
-    --text: #e6ebe9;
-    --muted: #a3afab;
-    --line: #2c3532;
-    --accent: #6fd1b4;
-    --accent-soft: #1d3530;
-    --warn-soft: #3a3120;
-    color-scheme: dark;
+    --bg: #0d0f12;
+    --panel: #15181d;
+    --text: #e7e9ec;
+    --muted: #8b939e;
+    --border: #2a2f36;
+    --accent: #fb8a3c;
+    --accent-line: #f97316;
+    --accent-text: #0d0f12;
+    --accent-soft: #2a1a0e;
+    --note-bg: #22170e;
+    --note-border: #6b3a15;
   }
 }
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
-}
+body { margin: 0; background: var(--bg); }
+
+h1, h2, h3 { font-family: var(--mono); line-height: 1.3; font-weight: 700; margin: 0 0 0.6em; }
+h1 { font-size: clamp(1.5rem, 4vw, 1.9rem); letter-spacing: -0.01em; }
+h2 { font-size: 1.2rem; margin-top: 2.2em; padding-top: 0.2em; }
+h3 { font-size: 1.02rem; margin-top: 1.6em; }
+p, ul, ol { margin: 0 0 0.9em; }
+li { margin-bottom: 0.25em; }
 a { color: var(--accent); text-underline-offset: 0.15em; }
 a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent-line); outline-offset: 2px; }
 img { max-width: 100%; height: auto; }
-code { font: 0.9em/1.4 ui-monospace, "Cascadia Code", "DejaVu Sans Mono", monospace; background: var(--accent-soft); padding: 0.1em 0.35em; border-radius: 5px; }
-pre { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.9rem 1rem; overflow-x: auto; }
-pre code { background: none; padding: 0; }
-h1, h2, h3 { line-height: 1.25; }
-h1 { font-size: clamp(1.8rem, 5vw, 2.4rem); margin: 0 0 0.6rem; }
-h2 { font-size: 1.35rem; margin-top: 2.4rem; }
-h3 { font-size: 1.1rem; margin-top: 1.6rem; }
-table { border-collapse: collapse; width: 100%; font-size: 0.95rem; display: block; overflow-x: auto; }
-th, td { text-align: left; padding: 0.45rem 0.6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
-th { color: var(--muted); font-weight: 600; }
+strong { font-weight: 650; }
 
-.wrap { max-width: var(--max); margin: 0 auto; padding: 0 16px; }
-.lead { font-size: 1.15rem; color: var(--muted); margin-top: 0; }
-.note { background: var(--warn-soft); border-radius: var(--radius); padding: 0.8rem 1rem; }
-.button {
-  display: inline-block; background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 600;
-  padding: 0.6rem 1.1rem; border-radius: 999px; margin: 0.3rem 0.4rem 0.3rem 0;
+code, pre, .mono { font-family: var(--mono); }
+code { font-size: 0.88em; background: var(--panel); border: 1px solid var(--border); padding: 0.05em 0.35em; border-radius: 4px; }
+pre { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: 0.9rem 1rem; overflow-x: auto; font-size: 0.85rem; line-height: 1.55; }
+pre code { background: none; border: 0; padding: 0; font-size: inherit; }
+
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; display: block; overflow-x: auto; margin-bottom: 1em; }
+th, td { text-align: left; padding: 0.45rem 0.7rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+td:first-child { font-family: var(--mono); white-space: nowrap; }
+
+/* Kleine Großbuchstaben-Überschrift, wie auf Gerätefronten */
+.label { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.lead { font-size: 1.1rem; color: var(--muted); max-width: 40rem; }
+.hint { color: var(--muted); font-size: 0.9em; }
+
+.note {
+  display: block;
+  background: var(--note-bg);
+  border: 1px solid var(--note-border);
+  border-left: 3px solid var(--accent-line);
+  border-radius: var(--radius);
+  padding: 0.65em 1em;
+  margin: 1em 0;
 }
-.button.secondary { background: transparent; color: var(--accent); border: 1.5px solid var(--accent); }
+
+.button {
+  display: inline-block;
+  font: 600 0.92rem/1.2 var(--mono);
+  padding: 0.6em 1.1em;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  text-decoration: none;
+  margin: 0.25rem 0.5rem 0.25rem 0;
+}
+.button:hover { border-color: var(--accent-line); }
+.button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
+.button.primary:hover { filter: brightness(1.08); }
+
+.card { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.1rem 1.3rem; }

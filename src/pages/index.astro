@@ -1,37 +1,39 @@
 ---
 import Base from '../layouts/Base.astro';
 
-const cards = [
-  { href: '/projekte/anyway/', title: 'Anyway', text: 'Programmiersoftware für das AnyTone AT-D890UV, direkt im Browser. Repeater, APRS, DMR und Hotspot mit einem Assistenten.', tag: 'Alpha' },
-  { href: '/aprs/', title: 'APRS', text: 'Positionsmeldungen per Funk: Einstieg, Einstellungen und Erfahrungen aus dem Betrieb.', tag: 'in Arbeit' },
-  { href: '/pruefung/', title: 'Prüfungstrainer', text: 'Spielerisch lernen für die Amateurfunkprüfung in Österreich – mit Lernquiz und Fortschritt.', tag: 'geplant' },
-  { href: '/ueber-mich/', title: 'Über mich', text: 'Wer hinter OE2PDR steckt und was mich sonst noch beschäftigt.', tag: 'in Arbeit' },
+const projects = [
+  { href: '/projekte/anyway/', title: 'Anyway', status: 'Alpha',
+    text: 'Programmiersoftware für das AnyTone AT-D890UV, die direkt im Browser läuft. Ein Assistent erstellt Kanäle, Zonen sowie DMR- und APRS-Einstellungen.' },
+  { href: '/aprs/', title: 'APRS', status: 'In Vorbereitung',
+    text: 'Grundlagen des Automatic Packet Reporting System, Einstellungen am Funkgerät und Hinweise für den Betrieb.' },
+  { href: '/pruefung/', title: 'Prüfungstrainer', status: 'Geplant',
+    text: 'Lernprogramm zur Vorbereitung auf die Amateurfunkprüfung in Österreich – mit Lernquiz und sichtbarem Lernfortschritt.' },
+  { href: '/ueber-mich/', title: 'Über mich', status: 'In Vorbereitung',
+    text: 'Zur Person hinter dem Rufzeichen und zu weiteren Interessen.' },
 ];
 ---
 <Base title="OE2PDR">
-  <h1>Servus, hier funkt OE2PDR</h1>
-  <p class="lead">Amateurfunk aus Neumarkt am Wallersee im Salzburger Flachgau. Hier sammle ich meine Projekte –
-    Software, Anleitungen und Lernhilfen für Funkamateure und alle, die es werden wollen.</p>
+  <span class="label">Amateurfunkstation · Salzburg</span>
+  <h1>Projekte rund um den Amateurfunk</h1>
+  <p class="lead">Ich bin Peter Berger, Funkamateur mit dem Rufzeichen OE2PDR. Hier stelle ich Software, Anleitungen
+    und Lernmaterial vor, die ich für den Funkbetrieb entwickle – frei zugänglich für alle, die sich für Amateurfunk
+    interessieren.</p>
 
-  <div class="cards">
-    {cards.map((c) => (
-      <a class="card" href={c.href}>
-        <span class="tag">{c.tag}</span>
-        <h2>{c.title}</h2>
-        <p>{c.text}</p>
+  <div class="grid">
+    {projects.map((p) => (
+      <a class="card project" href={p.href}>
+        <span class="label">{p.status}</span>
+        <h2>{p.title}</h2>
+        <p>{p.text}</p>
       </a>
     ))}
   </div>
 </Base>
 
 <style>
-  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; margin-top: 2rem; }
-  .card {
-    display: block; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
-    padding: 1.1rem 1.2rem; color: var(--text); text-decoration: none; transition: border-color 0.15s, transform 0.15s;
-  }
-  .card:hover { border-color: var(--accent); transform: translateY(-2px); }
-  .card h2 { margin: 0.4rem 0 0.3rem; font-size: 1.2rem; color: var(--accent); }
-  .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
-  .tag { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 0.9rem; margin-top: 2rem; }
+  .project { display: block; color: var(--text); text-decoration: none; transition: border-color 0.15s, background 0.15s; }
+  .project:hover { border-color: var(--accent-line); background: var(--accent-soft); }
+  .project h2 { margin: 0.35rem 0 0.4rem; font-size: 1.1rem; padding: 0; color: var(--accent); }
+  .project p { margin: 0; color: var(--muted); font-size: 0.95rem; }
 </style>

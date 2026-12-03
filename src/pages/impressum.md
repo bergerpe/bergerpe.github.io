@@ -4,6 +4,8 @@ title: Impressum
 description: Impressum und Offenlegung gemäß § 25 Mediengesetz.
 ---
 
+<span class="label">Rechtliches</span>
+
 # Impressum
 
 ## Medieninhaber und Herausgeber

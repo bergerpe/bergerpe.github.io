@@ -3,8 +3,10 @@ layout: ../layouts/Page.astro
 title: APRS
 ---
 
+<span class="label">In Vorbereitung</span>
+
 # APRS
 
-Hier entsteht eine Seite über APRS – Einstieg, Einstellungen am Funkgerät und Erfahrungen aus dem Betrieb.
+Auf dieser Seite entsteht eine Einführung in APRS (Automatic Packet Reporting System): Grundlagen, Einstellungen am Funkgerät und Hinweise für den Betrieb.
 
-Schau bald wieder vorbei.
+<p class="note">Diese Seite befindet sich im Aufbau.</p>

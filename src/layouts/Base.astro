@@ -1,16 +1,19 @@
 ---
-// Rahmen jeder Seite: Kopf mit Navigation, Inhalt, Fuß mit Impressum und Datenschutz.
+// Rahmen jeder Seite wie bei Anyway: Seitenleiste mit Marke und Navigation, rechts der Inhalt.
+import '@fontsource-variable/jetbrains-mono/wght.css';
 import '../styles/global.css';
 
 interface Props { title: string; description?: string }
-const { title, description = 'Amateurfunkstation OE2PDR: Projekte rund um Funk, APRS und die Amateurfunkprüfung.' } = Astro.props;
+const { title, description = 'Amateurfunkstation OE2PDR: Software, Anleitungen und Lernmaterial rund um den Amateurfunk.' } = Astro.props;
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
-const nav = [
-  { href: '/', label: 'Start' },
-  { href: '/projekte/anyway/', label: 'Anyway' },
-  { href: '/aprs/', label: 'APRS' },
-  { href: '/pruefung/', label: 'Prüfung' },
-  { href: '/ueber-mich/', label: 'Über mich' },
+const groups = [
+  { label: 'Übersicht', pages: [{ href: '/', label: 'Start' }] },
+  { label: 'Projekte', pages: [
+    { href: '/projekte/anyway/', label: 'Anyway' },
+    { href: '/aprs/', label: 'APRS' },
+    { href: '/pruefung/', label: 'Prüfungstrainer' },
+  ] },
+  { label: 'Person', pages: [{ href: '/ueber-mich/', label: 'Über mich' }] },
 ];
 const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(href.replace(/\/$/, '')));
 ---
@@ -19,42 +22,97 @@ const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title === 'OE2PDR' ? title : `${title} · OE2PDR`}</title>
+    <title>{title === 'OE2PDR' ? 'OE2PDR – Amateurfunk' : `${title} · OE2PDR`}</title>
     <meta name="description" content={description} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
   </head>
   <body>
-    <header>
-      <div class="wrap bar">
-        <a class="brand" href="/">OE2PDR</a>
+    <div class="shell">
+      <aside>
+        <a class="brand" href="/">
+          <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+            <rect x="8" y="9" width="16" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="2.2" />
+            <path d="M19 9V2" stroke="var(--accent-line)" stroke-width="2.6" stroke-linecap="round" />
+            <rect x="12" y="13" width="8" height="5" rx="1" fill="var(--accent-line)" />
+          </svg>
+          <div>
+            <strong>OE2PDR</strong>
+            <span class="label">Amateurfunk</span>
+          </div>
+        </a>
         <nav aria-label="Hauptnavigation">
-          {nav.map((n) => <a href={n.href} aria-current={active(n.href) ? 'page' : undefined}>{n.label}</a>)}
+          {groups.map((g) => (
+            <>
+              <span class="label section">{g.label}</span>
+              {g.pages.map((p) => <a href={p.href} aria-current={active(p.href) ? 'page' : undefined}>{p.label}</a>)}
+            </>
+          ))}
         </nav>
+      </aside>
+
+      <div class="main">
+        <main>
+          <slot />
+        </main>
+        <footer>
+          <span>© {new Date().getFullYear()} Peter Berger, OE2PDR</span>
+          <a href="/impressum/">Impressum</a>
+          <a href="/datenschutz/">Datenschutz</a>
+        </footer>
       </div>
-    </header>
-    <main class="wrap">
-      <slot />
-    </main>
-    <footer>
-      <div class="wrap">
-        <span>© {new Date().getFullYear()} Peter Berger, OE2PDR</span>
-        <a href="/impressum/">Impressum</a>
-        <a href="/datenschutz/">Datenschutz</a>
-      </div>
-    </footer>
+    </div>
   </body>
 </html>
 
 <style>
-  header { border-bottom: 1px solid var(--line); background: var(--surface); }
-  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1.2rem; padding-top: 0.8rem; padding-bottom: 0.8rem; }
-  .brand { font-weight: 800; letter-spacing: 0.06em; text-decoration: none; color: var(--text); margin-right: auto; }
-  nav { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; }
-  nav a { color: var(--muted); text-decoration: none; padding: 0.15rem 0; }
-  nav a:hover, nav a[aria-current='page'] { color: var(--accent); box-shadow: inset 0 -2px var(--accent); }
-  main { padding-top: 2.2rem; padding-bottom: 3rem; min-height: 60vh; }
-  footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
-  footer .wrap { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; padding-top: 1.2rem; padding-bottom: 1.6rem; }
+  .shell { display: grid; grid-template-columns: 220px 1fr; min-height: 100vh; }
+
+  aside {
+    border-right: 1px solid var(--border);
+    background: var(--panel);
+    padding: 1.1rem 0.9rem;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    font-family: var(--mono);
+    font-size: 0.9rem;
+  }
+  .brand { display: flex; gap: 0.6rem; align-items: center; padding: 0 0.4rem 1.4rem; color: var(--text); text-decoration: none; }
+  .brand strong { display: block; font-size: 1.2rem; line-height: 1.1; letter-spacing: 0.02em; }
+  .brand .label { font-size: 0.66rem; letter-spacing: 0.2em; }
+
+  nav { display: flex; flex-direction: column; gap: 0.15rem; }
+  nav a {
+    color: var(--text);
+    text-decoration: none;
+    border-left: 3px solid transparent;
+    border-radius: 0 var(--radius) var(--radius) 0;
+    padding: 0.45em 0.75em;
+  }
+  nav a:hover { background: var(--bg); }
+  nav a[aria-current='page'] { border-left-color: var(--accent-line); background: var(--bg); color: var(--accent); font-weight: 600; }
+  nav .section { padding: 1.1rem 0.9rem 0.35rem; }
+  nav .section:first-child { padding-top: 0; }
+
+  .main { display: flex; flex-direction: column; min-width: 0; }
+  main { width: 100%; max-width: calc(var(--read) + 3rem); padding: 2.4rem 1.5rem 2rem; }
+  footer {
+    display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem;
+    max-width: calc(var(--read) + 3rem); padding: 1.5rem; margin-top: auto;
+    font: 0.8rem/1.5 var(--mono); color: var(--muted);
+  }
   footer a { color: var(--muted); }
+
+  @media (max-width: 760px) {
+    .shell { grid-template-columns: 1fr; }
+    aside { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--border); padding: 0.8rem 16px; }
+    .brand { padding: 0 0 0.6rem; }
+    nav { flex-direction: row; flex-wrap: wrap; gap: 0.2rem 0.4rem; }
+    nav .section { display: none; }
+    nav a { border-left: 0; border-bottom: 2px solid transparent; border-radius: 0; padding: 0.3em 0.4em; }
+    nav a[aria-current='page'] { border-bottom-color: var(--accent-line); background: none; }
+    main { padding: 1.6rem 16px 1.5rem; }
+    footer { padding: 1.2rem 16px; }
+  }
 </style>

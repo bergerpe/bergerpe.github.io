@@ -4,18 +4,20 @@ title: Anyway
 description: Anyway programmiert das AnyTone AT-D890UV direkt im Browser – ohne Installation, ohne Treiber.
 ---
 
+<span class="label">Projekt · Alpha</span>
+
 # Anyway
 
 Programmiersoftware für das **AnyTone AT-D890UV**, die im Browser läuft – unter Linux, macOS und Windows, ohne
 Installation und ohne Treiber. Ein Assistent führt in wenigen Schritten zu einer fertigen Konfiguration für den
 Amateurfunk und schreibt sie ins Funkgerät.
 
-<a class="button" href="https://anyway.oe2pdr.org">Anyway öffnen</a>
+<a class="button primary" href="https://anyway.oe2pdr.org">Anyway öffnen</a>
 <a class="button secondary" href="https://github.com/bergerpe/anyway">Quellcode auf GitHub</a>
 
 <p class="note"><strong>Alpha-Version.</strong> Lesen und Schreiben funktionieren und sind am Gerät geprüft. Vor jedem
-Schreiben sichert Anyway den bisherigen Stand als Rückgängig-Datei. Benutzung auf eigene Verantwortung –
-Fehlermeldungen sind willkommen.</p>
+Schreiben sichert Anyway den bisherigen Stand als Rückgängig-Datei. Die Benutzung erfolgt auf eigene Verantwortung;
+über Rückmeldungen und Fehlerberichte freue ich mich.</p>
 
 ## Was Anyway kann
 
@@ -47,8 +49,8 @@ Fehlermeldungen sind willkommen.</p>
 
 ### 3. Zuerst sichern
 
-Unter **Gerät → Sicherung** liest Anyway den ganzen Speicher aus und speichert ihn als Datei. Heb sie gut auf – damit
-lässt sich jeder Stand wiederherstellen.
+Unter **Gerät → Sicherung** liest Anyway den ganzen Speicher aus und speichert ihn als Datei. Bewahre diese Datei gut auf;
+sie ist die Grundlage, um zum bisherigen Stand zurückzukehren.
 
 ### 4. Konfigurieren mit dem Assistenten
 
@@ -91,9 +93,9 @@ Bei BrandMeister die statischen Sprechgruppen auf den passenden Zeitschlitz lege
 
 ### 6. Wenn etwas schiefgeht
 
-Heb die Sicherung und die Rückgängig-Dateien auf. Zurückschreiben lassen sie sich derzeit mit dem
-Kommandozeilenwerkzeug `tools/anytone_write.py` aus dem Quellcode; in der App selbst ist das geplant. Bitte melde
-Fehler mit einer kurzen Beschreibung – am besten mit Gerätemodell und Firmware-Version.
+Bewahre die Sicherung und die Rückgängig-Dateien auf. Zurückschreiben lassen sie sich derzeit mit dem
+Kommandozeilenwerkzeug `tools/anytone_write.py` aus dem Quellcode; in der App selbst ist das geplant. Fehlerberichte
+sind willkommen – am besten mit einer kurzen Beschreibung, dem Gerätemodell und der Firmware-Version.
 
 ## Kanalplätze
 

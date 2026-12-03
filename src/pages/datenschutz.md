@@ -4,6 +4,8 @@ title: Datenschutz
 description: Datenschutzerklärung für www.oe2pdr.org und Anyway.
 ---
 
+<span class="label">Rechtliches</span>
+
 # Datenschutzerklärung
 
 Der Schutz deiner Daten ist mir wichtig. Diese Website und Anyway kommen ohne Cookies, ohne Tracking, ohne

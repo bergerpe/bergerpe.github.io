@@ -3,8 +3,10 @@ layout: ../layouts/Page.astro
 title: Über mich
 ---
 
+<span class="label">In Vorbereitung</span>
+
 # Über mich
 
-Hier stelle ich mich bald vor – Amateurfunk und meine anderen Hobbys.
+Hier stelle ich mich in Kürze vor – mit einigen Worten zu meinem Weg in den Amateurfunk und zu weiteren Interessen.
 
-Schau bald wieder vorbei.
+<p class="note">Diese Seite befindet sich im Aufbau.</p>
