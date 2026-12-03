@@ -38,7 +38,8 @@ very welcome.</p>
 
 ### 1. What you need
 
-- A browser with **Web Serial**: Chrome, Edge or Chromium (Firefox and Safari do not support it).
+- A browser with **Web Serial**: Firefox, Chrome, Edge or Chromium. Tested with Firefox and Chromium on Linux.
+  Safari does not currently support Web Serial.
 - The USB programming cable of the AT-D890UV.
 - **Linux:** the radio appears as `/dev/ttyACM0`. Your user needs to be in the group `dialout`
   (Debian, Ubuntu) or `uucp` (Arch).
@@ -124,5 +125,11 @@ ideally with a short description, the radio model and the firmware version.
   include it.
 
 Anyway is licensed under the [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/):
-free for any noncommercial use. AnyTone is a trademark of its owner; Anyway is a private project with no affiliation
-to the manufacturer.
+free for any noncommercial use – personal use, amateur radio clubs, schools and non-profit organisations.
+
+- **Forks and modified versions** are welcome for noncommercial purposes. Whoever passes on the software or parts of
+  it must include the licence and the notices naming the original project and its source.
+- **Commercial use**, e.g. by manufacturers or dealers, needs a separate licence. Please send enquiries to
+  [peter@oe2pdr.org](mailto:peter@oe2pdr.org).
+
+AnyTone is a trademark of its owner; Anyway is a private project with no affiliation to the manufacturer.

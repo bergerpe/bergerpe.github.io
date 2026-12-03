@@ -37,7 +37,8 @@ Schreiben sichert Anyway den bisherigen Stand als Rückgängig-Datei. Die Benutz
 
 ### 1. Was du brauchst
 
-- Einen Browser mit **Web Serial**: Chrome, Edge oder Chromium (Firefox und Safari können das nicht).
+- Einen Browser mit **Web Serial**: Firefox, Chrome, Edge oder Chromium. Getestet mit Firefox und Chromium unter
+  Linux. Safari unterstützt Web Serial derzeit nicht.
 - Das USB-Programmierkabel des AT-D890UV.
 - **Linux:** Das Gerät erscheint als `/dev/ttyACM0`. Dein Benutzer braucht die Gruppe `dialout`
   (Debian, Ubuntu) bzw. `uucp` (Arch).
@@ -120,5 +121,11 @@ sind willkommen – am besten mit einer kurzen Beschreibung, dem Gerätemodell u
 - Kontakte: Callsign data from [RadioID.net](https://radioid.net) – die Datei lädst du selbst; Anyway liefert sie nicht mit.
 
 Anyway steht unter der [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/):
-frei für jede nicht-kommerzielle Nutzung. AnyTone ist eine Marke ihres Inhabers; Anyway ist ein privates Projekt
-ohne Verbindung zum Hersteller.
+frei für jede nicht-kommerzielle Nutzung – privat, in Amateurfunkclubs, Schulen und gemeinnützigen Organisationen.
+
+- **Forks und eigene Varianten** sind für nicht-kommerzielle Zwecke willkommen. Wer die Software oder Teile davon
+  weitergibt, muss die Lizenz und die Hinweise auf das Originalprojekt und seine Quelle mitgeben.
+- **Kommerzielle Nutzung**, etwa durch Hersteller oder Händler, braucht eine eigene Lizenz. Anfragen bitte an
+  [peter@oe2pdr.org](mailto:peter@oe2pdr.org).
+
+AnyTone ist eine Marke ihres Inhabers; Anyway ist ein privates Projekt ohne Verbindung zum Hersteller.
