@@ -40,7 +40,7 @@ The catch with this class of radio: it needs extensive programming, and that put
 
 ## Write to me!
 
-My home station can be reached via APRS. Just send a message to **OE2PDR-2** – I am happy about every contact.
+All ways to reach me are listed under [Contact](/en/contact/). My home station can be reached via APRS. Just send a message to **OE2PDR-2** – I am happy about every contact.
 
 And for the curious: this way you might also find out what I am currently tinkering with. It has something to do with APRS, forests and hiking trails … 😉
 

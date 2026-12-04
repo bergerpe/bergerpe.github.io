@@ -10,6 +10,7 @@ export const ROUTES = {
   exam: { de: '/pruefung/', en: '/en/exam/' },
   about: { de: '/ueber-mich/', en: '/en/about/' },
   legal: { de: '/impressum/', en: '/en/legal-notice/' },
+  contact: { de: '/kontakt/', en: '/en/contact/' },
   privacy: { de: '/datenschutz/', en: '/en/privacy/' },
 } as const satisfies Record<string, Record<Lang, string>>;
 export type PageId = keyof typeof ROUTES;
@@ -19,7 +20,7 @@ export const UI = {
     tagline: 'Amateurfunk',
     navLabel: 'Hauptnavigation',
     groups: { overview: 'Übersicht', projects: 'Projekte', person: 'Person' },
-    pages: { home: 'Start', anyway: 'Anyway', aprs: 'APRS', exam: 'Prüfungstrainer', about: 'Über mich', legal: 'Impressum', privacy: 'Datenschutz' },
+    pages: { home: 'Start', anyway: 'Anyway', aprs: 'APRS', exam: 'Prüfungstrainer', about: 'Über mich', contact: 'Kontakt', legal: 'Impressum', privacy: 'Datenschutz' },
     switchTo: 'English',
     defaultDescription: 'Amateurfunkstation OE2PDR: Software, Anleitungen und Lernmaterial rund um den Amateurfunk.',
     homeTitle: 'OE2PDR – Amateurfunk',
@@ -28,7 +29,7 @@ export const UI = {
     tagline: 'Amateur radio',
     navLabel: 'Main navigation',
     groups: { overview: 'Overview', projects: 'Projects', person: 'Person' },
-    pages: { home: 'Home', anyway: 'Anyway', aprs: 'APRS', exam: 'Exam trainer', about: 'About me', legal: 'Legal notice', privacy: 'Privacy' },
+    pages: { home: 'Home', anyway: 'Anyway', aprs: 'APRS', exam: 'Exam trainer', about: 'About me', contact: 'Contact', legal: 'Legal notice', privacy: 'Privacy' },
     switchTo: 'Deutsch',
     defaultDescription: 'Amateur radio station OE2PDR: software, guides and learning material for amateur radio.',
     homeTitle: 'OE2PDR – Amateur radio',

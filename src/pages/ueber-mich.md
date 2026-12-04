@@ -40,7 +40,7 @@ Der Haken an dieser Geräteklasse: Sie muss sehr umfangreich programmiert werden
 
 ## Schreib mir!
 
-Meine Heimstation ist über APRS erreichbar. Schick einfach eine Nachricht an **OE2PDR-2**, ich freue mich über jeden Kontakt.
+Alle Wege zu mir stehen unter [Kontakt](/kontakt/). Meine Heimstation ist über APRS erreichbar. Schick einfach eine Nachricht an **OE2PDR-2**, ich freue mich über jeden Kontakt.
 
 Und wer neugierig ist: Vielleicht erfährst du auf diesem Weg auch, woran ich gerade tüftle. Es hat etwas mit APRS, Wald und Wanderwegen zu tun … 😉
 
