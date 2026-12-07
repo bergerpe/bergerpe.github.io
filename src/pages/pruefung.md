@@ -2,12 +2,45 @@
 layout: ../layouts/Page.astro
 page: exam
 title: Prüfungstrainer
+description: Der AFU-Trainer bereitet auf die mündliche Amateurfunkprüfung in Österreich vor – Klasse 3 und 4, im Browser, ohne Anmeldung.
 ---
 
-<span class="label">In Vorbereitung</span>
+<span class="label">Projekt · Beta</span>
 
 # Prüfungstrainer
 
-Hier entsteht ein Lernprogramm zur Vorbereitung auf die Amateurfunkprüfung in Österreich. Geplant sind ein Lernquiz zu allen Prüfungsgebieten und eine übersichtliche Anzeige des Lernfortschritts.
+Der **AFU-Trainer** bereitet auf die mündliche Amateurfunkprüfung beim Fernmeldebüro vor – für die
+Bewilligungsklassen **3** und **4** sowie die Aufstockung von 3 auf 4. Er läuft im Browser, am besten am Handy,
+ohne Anmeldung und auch offline. Dein Lernfortschritt bleibt auf deinem Gerät.
 
-<p class="note">Diese Seite befindet sich im Aufbau.</p>
+<a class="button primary" href="https://trainer.oe2pdr.org">AFU-Trainer öffnen</a>
+<a class="button secondary" href="https://github.com/bergerpe/afu-trainer">Quellcode auf GitHub</a>
+
+<p class="note"><strong>Beta-Version.</strong> Alle 229 Fragen des Prüfungskatalogs sind mit Lernkarten abgedeckt.
+Die Karten werden derzeit fachlich gegengelesen; noch nicht geprüfte Karten sind als <em>Entwurf</em> markiert.
+Fehler und Anmerkungen meldest du direkt über den Link unter jeder Karte.</p>
+
+## So lernst du
+
+- **Lernkarten:** Zu jeder Katalogfrage eine kurze Prüfungsantwort, dazu „Wozu brauche ich das?“, Hintergrund und
+  Merkhilfe. Du antwortest zuerst selbst – am besten laut, wie in der Prüfung – und deckst dann auf.
+- **Wiederholen nach dem Karteikasten:** Was du sicher weißt, kommt erst nach Tagen wieder, Unsicheres schon morgen.
+- **Prüfungssimulation:** Je drei zufällige Fragen pro Prüfungsgegenstand wie beim Fernmeldebüro, auf Wunsch mit Uhr.
+- **Üben und spielen:** Schnellquiz, Buchstabieren, Q-Gruppen, Landeskenner, Bandgrenzen sowie Dezibel und ERP.
+- **Fortschritt mit Funkbezug:** Ein S-Meter je Prüfungsgegenstand zeigt, wie viel sitzt; S9+ heißt prüfungsreif.
+  Für abgeschlossene Themen gibt es QSL-Karten.
+
+## Rechtsstand
+
+Der Fragenkatalog des Fernmeldebüros stammt aus 2009; seither haben sich die Vorschriften geändert. Das
+Amateurfunkgesetz 1998 ist aufgehoben, die Regeln stehen heute im Telekommunikationsgesetz 2021, die Frequenzbereiche
+in der Frequenznutzungsverordnung. Die Lernkarten folgen dem aktuellen Rechtsstand (Dezember 2026) und nennen die
+Quellen.
+
+## Daten und Lizenzen
+
+Der Wortlaut der Katalogfragen stammt aus dem *Fragenkatalog Amateurfunk* des Fernmeldebüros. Antworten und
+Erklärungen sind eigene Texte. Der Programmcode steht unter der
+[PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/), die Lernkarten unter
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de) – frei für Kurse, Clubs und alle, die
+nicht kommerziell lernen und lehren.

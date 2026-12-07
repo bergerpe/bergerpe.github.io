@@ -28,9 +28,9 @@ Informationen zu eigenen Projekten (Software, Anleitungen, Lernhilfen für die A
 ## Haftung
 
 Die Inhalte dieser Website werden mit Sorgfalt erstellt; für Richtigkeit, Vollständigkeit und Aktualität wird jedoch
-keine Gewähr übernommen. Die angebotene Software, insbesondere Anyway, ist in Entwicklung und wird ohne Gewährleistung
+keine Gewähr übernommen. Die angebotene Software, insbesondere Anyway und der AFU-Trainer, ist in Entwicklung und wird ohne Gewährleistung
 bereitgestellt; die Benutzung erfolgt auf eigene Verantwortung. Die Haftung ist ausgeschlossen, soweit dies
-gesetzlich zulässig ist.
+gesetzlich zulässig ist. Die Lernkarten des AFU-Trainers ersetzen nicht die geltenden Rechtsvorschriften.
 
 Für Inhalte externer Websites, auf die verlinkt wird, sind ausschließlich deren Betreiber verantwortlich. Zum
 Zeitpunkt der Verlinkung waren keine rechtswidrigen Inhalte erkennbar; bei Bekanntwerden von Rechtsverletzungen
@@ -39,6 +39,7 @@ werden solche Links umgehend entfernt.
 ## Urheberrecht
 
 Texte und Bilder dieser Website sind urheberrechtlich geschützt, sofern nicht anders angegeben. Der Quellcode von
-Anyway steht unter der Lizenz PolyForm Noncommercial 1.0.0.
+Anyway und des AFU-Trainers steht unter der Lizenz PolyForm Noncommercial 1.0.0, die Lernkarten des AFU-Trainers
+stehen unter CC BY-NC-SA 4.0.
 
 Hinweise zum Datenschutz: [Datenschutzerklärung](/datenschutz/).

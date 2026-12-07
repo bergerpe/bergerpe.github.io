@@ -2,14 +2,14 @@
 layout: ../layouts/Page.astro
 page: privacy
 title: Datenschutz
-description: Datenschutzerklärung für www.oe2pdr.org und Anyway.
+description: Datenschutzerklärung für www.oe2pdr.org, Anyway und den AFU-Trainer.
 ---
 
 <span class="label">Rechtliches</span>
 
 # Datenschutzerklärung
 
-Der Schutz deiner Daten ist mir wichtig. Diese Website und Anyway kommen ohne Cookies, ohne Tracking, ohne
+Der Schutz deiner Daten ist mir wichtig. Diese Website, Anyway und der AFU-Trainer kommen ohne Cookies, ohne Tracking, ohne
 Werbung und ohne Analysedienste aus. Es werden keine externen Schriften oder Skripte nachgeladen.
 
 ## Verantwortlicher
@@ -19,7 +19,7 @@ E-Mail: [peter@oe2pdr.org](mailto:peter@oe2pdr.org)
 
 ## Hosting (GitHub Pages)
 
-Diese Website und Anyway werden über GitHub Pages ausgeliefert, einen Dienst der GitHub, Inc., 88 Colin P. Kelly Jr.
+Diese Website, Anyway und der AFU-Trainer werden über GitHub Pages ausgeliefert, einen Dienst der GitHub, Inc., 88 Colin P. Kelly Jr.
 Street, San Francisco, CA 94107, USA. Beim Aufruf verarbeitet GitHub technisch notwendige Verbindungsdaten,
 insbesondere die IP-Adresse, Datum und Uhrzeit sowie die abgerufene Seite, um die Seiten auszuliefern und die
 Sicherheit des Dienstes zu gewährleisten. Ich selbst erhalte diese Daten nicht.
@@ -38,6 +38,14 @@ löschen“) entfernen. Das Speichern ist für die von dir gewünschte Funktion 
 
 Die Verbindung zum Funkgerät läuft über das USB-Kabel direkt zwischen Browser und Gerät; dabei werden keine Daten
 übers Internet übertragen.
+
+## Daten im Browser (AFU-Trainer)
+
+Der AFU-Trainer (trainer.oe2pdr.org) speichert deine Einstellungen (z. B. Bewilligungsklasse) und deinen
+Lernfortschritt **nur lokal in deinem Browser**. Diese Daten werden nicht an mich oder Dritte übertragen; es gibt kein
+Konto. Eine Sicherungsdatei erstellst und überträgst du auf Wunsch selbst. Löschen kannst du alles in der App unter
+*Einstellungen → Alles auf diesem Gerät löschen* oder über die Browsereinstellungen. Der AFU-Trainer fragt keine
+Daten bei Dritten ab.
 
 ## Abrufe bei Drittanbietern (nur auf Knopfdruck)
 
