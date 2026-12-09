@@ -25,6 +25,7 @@ The cards are currently being reviewed; cards not yet reviewed are marked as <em
   with a Leitner box. More than 40 diagrams illustrate technology and operating.
 - **Learn by subject:** choose questions from regulations, operating, technology or all of them.
 - **Question catalogue:** all questions in their official wording; tap one to open its learning card.
+- **Study plan:** enter your exam date and the trainer suggests how many new questions to learn each day.
 - **Exam simulation:** three random questions per subject, like at the real exam, optionally with a timer.
 - **Practice games:** quick quiz with an explanation for every answer, phonetic alphabet, Q codes, prefixes, band edges, decibels and ERP.
 - **Progress with a radio touch:** an S-meter per subject, and QSL cards for completed topics.

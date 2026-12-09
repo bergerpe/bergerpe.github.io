@@ -28,6 +28,8 @@ Hinweise auf Fehler nehme ich gern über die <a href="/kontakt/">Kontaktseite</a
 - **Lernen nach Gebiet:** Du wählst, ob die Fragen aus Recht, Betrieb, Technik oder allen Gebieten kommen.
 - **Fragenkatalog zum Nachschlagen:** Alle Katalogfragen im Wortlaut; ein Tipp auf eine Frage öffnet ihre Lernkarte.
 - **Wiederholen nach dem Karteikasten:** Was du sicher weißt, kommt erst nach Tagen wieder, Unsicheres schon morgen.
+- **Lernplan bis zur Prüfung:** Trag deinen Prüfungstermin ein, und der Trainer sagt dir, wie viele neue Fragen du
+  täglich lernen solltest. Ohne Termin empfiehlt er die Vorbereitungszeit für deine Klasse.
 - **Prüfungssimulation:** Je drei zufällige Fragen pro Prüfungsgegenstand wie beim Fernmeldebüro, auf Wunsch mit Uhr.
 - **Üben und spielen:** Schnellquiz mit Erklärung zu jeder Antwort, Buchstabieren, Q-Gruppen, Landeskenner, Bandgrenzen sowie Dezibel und ERP.
 - **Fortschritt mit Funkbezug:** Ein S-Meter je Prüfungsgegenstand zeigt, wie viel sitzt; S9+ heißt prüfungsreif.
