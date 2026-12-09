@@ -24,9 +24,12 @@ Fehler und Anmerkungen meldest du direkt über den Link unter jeder Karte.</p>
 
 - **Lernkarten:** Zu jeder Katalogfrage eine kurze Prüfungsantwort, dazu „Wozu brauche ich das?“, Hintergrund und
   Merkhilfe. Du antwortest zuerst selbst – am besten laut, wie in der Prüfung – und deckst dann auf.
+  Über 40 Abbildungen veranschaulichen Technik und Betrieb, vom Dipol bis zur toten Zone.
+- **Lernen nach Gebiet:** Du wählst, ob die Fragen aus Recht, Betrieb, Technik oder allen Gebieten kommen.
+- **Fragenkatalog zum Nachschlagen:** Alle Katalogfragen im Wortlaut; ein Tipp auf eine Frage öffnet ihre Lernkarte.
 - **Wiederholen nach dem Karteikasten:** Was du sicher weißt, kommt erst nach Tagen wieder, Unsicheres schon morgen.
 - **Prüfungssimulation:** Je drei zufällige Fragen pro Prüfungsgegenstand wie beim Fernmeldebüro, auf Wunsch mit Uhr.
-- **Üben und spielen:** Schnellquiz, Buchstabieren, Q-Gruppen, Landeskenner, Bandgrenzen sowie Dezibel und ERP.
+- **Üben und spielen:** Schnellquiz mit Erklärung zu jeder Antwort, Buchstabieren, Q-Gruppen, Landeskenner, Bandgrenzen sowie Dezibel und ERP.
 - **Fortschritt mit Funkbezug:** Ein S-Meter je Prüfungsgegenstand zeigt, wie viel sitzt; S9+ heißt prüfungsreif.
   Für abgeschlossene Themen gibt es QSL-Karten.
 
