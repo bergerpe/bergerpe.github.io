@@ -18,7 +18,7 @@ ohne Anmeldung und auch offline. Dein Lernfortschritt bleibt auf deinem Gerät.
 
 <p class="note"><strong>Beta-Version.</strong> Alle 229 Fragen des Prüfungskatalogs sind mit Lernkarten abgedeckt.
 Die Karten werden derzeit fachlich gegengelesen; noch nicht geprüfte Karten sind als <em>Entwurf</em> markiert.
-Fehler und Anmerkungen meldest du direkt über den Link unter jeder Karte.</p>
+Hinweise auf Fehler nehme ich gern über die <a href="/kontakt/">Kontaktseite</a> entgegen.</p>
 
 ## So lernst du
 
