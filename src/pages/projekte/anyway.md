@@ -16,6 +16,10 @@ Amateurfunk und schreibt sie ins Funkgerät.
 <a class="button primary" href="https://anyway.oe2pdr.org">Anyway öffnen</a>
 <a class="button secondary" href="https://github.com/bergerpe/anyway">Quellcode auf GitHub</a>
 
+<p class="note"><strong>Entwicklungspause.</strong> Mein Testgerät ist derzeit in Reparatur. Bis es zurück ist, gibt es
+keine neuen Funktionen und keine Tests am Gerät. Anyway bleibt online und nutzbar; Fehlerberichte nehme ich weiter gerne
+entgegen und bearbeite sie nach der Reparatur.</p>
+
 <p class="note"><strong>Alpha-Version.</strong> Lesen und Schreiben funktionieren und sind am Gerät geprüft. Vor jedem
 Schreiben sichert Anyway den bisherigen Stand als Rückgängig-Datei. Die Benutzung erfolgt auf eigene Verantwortung;
 über Rückmeldungen und Fehlerberichte freue ich mich.</p>
