@@ -16,9 +16,8 @@ writes it to the radio.
 <a class="button primary" href="https://anyway.oe2pdr.org">Open Anyway</a>
 <a class="button secondary" href="https://github.com/bergerpe/anyway">Source code on GitHub</a>
 
-<p class="note"><strong>Development on hold.</strong> My test radio is currently being repaired. Until it is back, there
-will be no new features and no tests on the radio. Anyway stays online and usable; I am still happy to receive bug reports
-and will work on them after the repair.</p>
+<p class="note"><strong>D890 tests paused.</strong> My AT-D890UV is currently being repaired. Until it is back, I cannot
+test changes on the radio. Anyway stays online and usable; I am still happy to receive bug reports.</p>
 
 <p class="note"><strong>Alpha version.</strong> Reading and writing work and have been tested on the radio. Before
 every write, Anyway saves the previous state as an undo file. Use at your own risk; feedback and bug reports are
