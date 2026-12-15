@@ -31,15 +31,17 @@ his own projects (software, guides, learning material for the amateur radio exam
 ## Liability
 
 The content of this website is created with care; however, no guarantee is given for its accuracy, completeness or
-timeliness. The software offered, in particular Anyway, is under development and provided without warranty; use is
-at your own risk. Liability is excluded to the extent permitted by law.
+timeliness. The software offered, in particular Anyway and AFU-Trainer, is under development and provided without warranty; use is
+at your own risk. Liability is excluded to the extent permitted by law. The
+learning cards of AFU-Trainer do not replace the applicable legal provisions.
 
 The operators of linked external websites are solely responsible for their content. At the time of linking, no
 unlawful content was apparent; links will be removed promptly if any infringement becomes known.
 
 ## Copyright
 
-Texts and images on this website are protected by copyright unless stated otherwise. The source code of Anyway is
-licensed under the PolyForm Noncommercial 1.0.0.
+Texts and images on this website are protected by copyright unless stated otherwise. The source code of Anyway and
+AFU-Trainer is licensed under the PolyForm Noncommercial 1.0.0; the learning cards of AFU-Trainer are licensed under
+CC BY-NC-SA 4.0.
 
 Information on data protection: [Privacy policy](/en/privacy/).
