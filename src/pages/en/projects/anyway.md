@@ -2,7 +2,7 @@
 layout: ../../../layouts/Page.astro
 page: anyway
 title: Anyway
-description: Anyway programs the AnyTone AT-D890UV directly in the browser – no installation, no drivers.
+description: Anyway programs the AnyTone AT-D890UV directly in the browser and creates files for Icom ID-52 PLUS, ID-50 and Radtel RT-950 PRO with SPARK.
 ---
 
 <span class="label">Project · Alpha</span>
@@ -13,6 +13,9 @@ Programming software for the **AnyTone AT-D890UV** that runs in the browser – 
 installation and no drivers. The app is available in English and German. A wizard guides you in a few steps to a complete amateur radio configuration and
 writes it to the radio.
 
+**New:** for the **Icom ID-52 PLUS** and **ID-50** and the **Radtel RT-950 PRO with SPARK firmware**, Anyway creates files
+that you import yourself.
+
 <a class="button primary" href="https://anyway.oe2pdr.org">Open Anyway</a>
 <a class="button secondary" href="https://github.com/bergerpe/anyway">Source code on GitHub</a>
 
@@ -21,9 +24,12 @@ test changes on the radio. Anyway stays online and usable; I am still happy to r
 
 <p class="note"><strong>Alpha version.</strong> Reading and writing work and have been tested on the radio. Before
 every write, Anyway saves the previous state as an undo file. Use at your own risk; feedback and bug reports are
-very welcome.</p>
+very welcome. The files for Icom and Radtel are new and not yet tested on every radio: please back up your radio before
+importing.</p>
 
 ## What Anyway does
+
+This list is for the AT-D890UV. The other radios have their own section further down.
 
 - **Channels and zones via wizard:** repeaters nearby or per region (state or province), simplex, PMR446 for
   listening.
@@ -37,7 +43,7 @@ very welcome.</p>
 - **Contacts, satellites, boot image** and a **full backup** of the radio memory.
 - **Offline:** after the first visit, Anyway also works without an internet connection.
 
-## Guide
+## Guide for the AT-D890UV
 
 ### 1. What you need
 
@@ -60,18 +66,13 @@ in a safe place; it lets you return to the previous state.
 
 ### 4. Configure with the wizard
 
-Under **Channels & zones**, the wizard asks step by step:
+Under **Channels & zones**, the wizard takes you through five steps:
 
-1. **About you** – your call sign determines country and band plan.
-2. **Location** – locator or position; determines which repeaters are considered.
-3. **Modes** – FM, DMR (with DMR ID).
-4. **Extras** – simplex, APRS, PMR446, your own hotspot.
-5. **Repeaters** – choose a radius or regions on the map.
-6. **Talk groups** – a suggestion for your country; change the order with the arrows, "Disconnect" (4000)
-   stays at the top.
-7. **Zones** – remove and reorder.
-8. **Result** – review and **write to the radio**. Anyway asks for confirmation first and creates an undo
-   file.
+1. **Radio** – choose the radio and the modes (FM, DMR).
+2. **About you** – call sign, DMR ID, country, location and your own hotspot.
+3. **Zones** – repeaters by radius or region, plus simplex, APRS, PMR446 and the talk groups.
+4. **Channels** – look at what Anyway puts together, remove and reorder zones.
+5. **Result** – review and **write to the radio**. Anyway asks for confirmation first and creates an undo file.
 
 After writing, the radio restarts. Connect again afterwards – Anyway then checks that everything arrived.
 
@@ -105,7 +106,15 @@ Keep the backup and the undo files. For now, they can be written back with the c
 `tools/anytone_write.py` from the source code; restoring from within the app is planned. Bug reports are welcome –
 ideally with a short description, the radio model and the firmware version.
 
-## Channel numbers
+## Icom and Radtel
+
+- **Icom ID-52 PLUS and ID-50:** two files for the microSD card. The memory channels (FM and D-STAR) are sorted into groups,
+  the repeater list contains positions for "Near Repeater". The import replaces the whole repeater list in the radio.
+- **Radtel RT-950 PRO (SPARK):** a channel backup for Spark Studio. You enter the group names there yourself.
+
+The result page of the wizard explains step by step how to get the files into the radio.
+
+## Channel numbers (AT-D890UV)
 
 | Number | Content |
 | --- | --- |

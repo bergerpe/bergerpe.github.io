@@ -2,7 +2,7 @@
 layout: ../../layouts/Page.astro
 page: anyway
 title: Anyway
-description: Anyway programmiert das AnyTone AT-D890UV direkt im Browser – ohne Installation, ohne Treiber.
+description: Anyway programmiert das AnyTone AT-D890UV direkt im Browser und erstellt Dateien für Icom ID-52 PLUS, ID-50 und Radtel RT-950 PRO mit SPARK.
 ---
 
 <span class="label">Projekt · Alpha</span>
@@ -13,6 +13,9 @@ Programmiersoftware für das **AnyTone AT-D890UV**, die im Browser läuft – un
 Installation und ohne Treiber. Die App gibt es auf Deutsch und Englisch. Ein Assistent führt in wenigen Schritten zu einer fertigen Konfiguration für den
 Amateurfunk und schreibt sie ins Funkgerät.
 
+**Neu:** Für **Icom ID-52 PLUS** und **ID-50** sowie das **Radtel RT-950 PRO mit SPARK-Firmware** erstellt Anyway Dateien, die
+du selbst importierst.
+
 <a class="button primary" href="https://anyway.oe2pdr.org">Anyway öffnen</a>
 <a class="button secondary" href="https://github.com/bergerpe/anyway">Quellcode auf GitHub</a>
 
@@ -21,9 +24,12 @@ keine Änderungen am Gerät. Anyway bleibt online und nutzbar; Fehlerberichte ne
 
 <p class="note"><strong>Alpha-Version.</strong> Lesen und Schreiben funktionieren und sind am Gerät geprüft. Vor jedem
 Schreiben sichert Anyway den bisherigen Stand als Rückgängig-Datei. Die Benutzung erfolgt auf eigene Verantwortung;
-über Rückmeldungen und Fehlerberichte freue ich mich.</p>
+über Rückmeldungen und Fehlerberichte freue ich mich. Die Dateien für Icom und Radtel sind neu und noch nicht an jedem
+Gerät getestet: Bitte sichere dein Gerät vor dem Import.</p>
 
 ## Was Anyway kann
+
+Die Liste gilt für das AT-D890UV. Für die anderen Geräte gibt es weiter unten einen eigenen Abschnitt.
 
 - **Kanäle und Zonen per Assistent:** Repeater in der Nähe oder je Region (Bundesland), Simplex, PMR446 zum Mithören.
 - **Feste Kanalplätze:** Jeder Kanal hat dauerhaft dieselbe Nummer und ist über den Ziffernblock direkt wählbar.
@@ -36,7 +42,7 @@ Schreiben sichert Anyway den bisherigen Stand als Rückgängig-Datei. Die Benutz
 - **Kontakte, Satelliten, Startbild** und eine **komplette Sicherung** des Gerätespeichers.
 - **Offline:** Nach dem ersten Besuch läuft Anyway auch ohne Internet.
 
-## Anleitung
+## Anleitung für das AT-D890UV
 
 ### 1. Was du brauchst
 
@@ -59,16 +65,13 @@ sie ist die Grundlage, um zum bisherigen Stand zurückzukehren.
 
 ### 4. Konfigurieren mit dem Assistenten
 
-Unter **Kanäle & Zonen** fragt der Assistent der Reihe nach:
+Unter **Kanäle & Zonen** führt der Assistent durch fünf Schritte:
 
-1. **Rufzeichen** – daraus ergeben sich Land und Bandplan.
-2. **Standort** – Locator, Ort oder Position; bestimmt, welche Repeater in Frage kommen.
-3. **Betriebsarten** – FM, DMR (mit DMR-ID).
-4. **Zusatzfunktionen** – Simplex, APRS, PMR446, eigener Hotspot.
-5. **Repeater** – Umkreis oder Regionen auf der Karte wählen.
-6. **Sprechgruppen** – Vorschlag für dein Land; Reihenfolge per Pfeil ändern, „Trennen“ (4000) steht oben.
-7. **Zonen** – ab- und umordnen.
-8. **Ergebnis** – prüfen und **ins Funkgerät schreiben**. Anyway fragt vorher nach und legt eine Rückgängig-Datei an.
+1. **Gerät** – Funkgerät und Betriebsarten (FM, DMR) wählen.
+2. **Über dich** – Rufzeichen, DMR-ID, Land, Standort und eigener Hotspot.
+3. **Zonen** – Repeater nach Umkreis oder Regionen, dazu Simplex, APRS, PMR446 und die Sprechgruppen.
+4. **Kanäle** – ansehen, was Anyway daraus zusammenstellt, Zonen abwählen und umordnen.
+5. **Ergebnis** – prüfen und **ins Funkgerät schreiben**. Anyway fragt vorher nach und legt eine Rückgängig-Datei an.
 
 Nach dem Schreiben startet das Funkgerät neu. Danach erneut verbinden – Anyway prüft dann, ob alles angekommen ist.
 
@@ -102,7 +105,15 @@ Bewahre die Sicherung und die Rückgängig-Dateien auf. Zurückschreiben lassen 
 Kommandozeilenwerkzeug `tools/anytone_write.py` aus dem Quellcode; in der App selbst ist das geplant. Fehlerberichte
 sind willkommen – am besten mit einer kurzen Beschreibung, dem Gerätemodell und der Firmware-Version.
 
-## Kanalplätze
+## Icom und Radtel
+
+- **Icom ID-52 PLUS und ID-50:** zwei Dateien für die microSD-Karte. Die Speicherkanäle (FM und D-STAR) kommen in Gruppen,
+  die Repeaterliste enthält Standorte für „Near Repeater“. Der Import ersetzt die ganze Repeaterliste im Gerät.
+- **Radtel RT-950 PRO (SPARK):** eine Kanalsicherung für Spark Studio. Die Gruppennamen trägst du dort selbst ein.
+
+Wie die Dateien ins Gerät kommen, steht Schritt für Schritt auf der Ergebnisseite des Assistenten.
+
+## Kanalplätze (AT-D890UV)
 
 | Nummer | Inhalt |
 | --- | --- |

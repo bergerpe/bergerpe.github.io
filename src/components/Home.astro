@@ -10,10 +10,10 @@ const T = {
     title: 'Projekte rund um den Amateurfunk',
     lead: 'Ich bin Peter, Funkamateur mit dem Rufzeichen OE2PDR. Hier stelle ich Software, Anleitungen und Lernmaterial vor, die ich für den Funkbetrieb entwickle – frei zugänglich für alle, die sich für Amateurfunk interessieren.',
     projects: [
-      { id: 'anyway', title: 'Anyway', status: 'Alpha', text: 'Programmiersoftware für das AnyTone AT-D890UV, die direkt im Browser läuft. Ein Assistent erstellt Kanäle, Zonen sowie DMR- und APRS-Einstellungen.' },
-      { id: 'aprs', title: 'APRS', status: 'In Vorbereitung', text: 'Grundlagen des Automatic Packet Reporting System, Einstellungen am Funkgerät und Hinweise für den Betrieb.' },
+      { id: 'anyway', title: 'Anyway', status: 'Alpha', text: 'Programmiersoftware im Browser für das AnyTone AT-D890UV, neu auch für Icom ID-52 PLUS und ID-50 sowie Radtel RT-950 PRO (SPARK). Ein Assistent stellt Kanäle und Zonen zusammen.' },
+      { id: 'aprs', title: 'APRS', status: 'Online', text: 'Viel mehr als Punkte auf der Karte: Nachrichten, Wetter und SOTA-Spots, dazu Pfad und Intervall und der echte Funkverkehr in Österreich auf einer Karte.' },
       { id: 'exam', title: 'Prüfungstrainer', status: 'Alpha', text: 'Lernkarten, Prüfungssimulation und Minispiele für die Amateurfunkprüfung in Österreich, Klasse 3 und 4 – im Browser, ohne Anmeldung.' },
-      { id: 'about', title: 'Über mich', status: 'Online', text: 'Zur Person hinter dem Rufzeichen: Notfunk, APRS-Messaging, die eigene Station und das AnyTone im Alltag.' },
+      { id: null, title: 'UKW Atlas OE', status: 'In Vorbereitung', text: 'Ein neues Projekt, das gerade entsteht. Mehr dazu in Kürze.' },
     ],
   },
   en: {
@@ -21,10 +21,10 @@ const T = {
     title: 'Amateur radio projects',
     lead: 'I am Peter, a radio amateur with the call sign OE2PDR. On this site I present software, guides and learning material that I develop for amateur radio operation – freely available to everyone interested in amateur radio.',
     projects: [
-      { id: 'anyway', title: 'Anyway', status: 'Alpha', text: 'Programming software for the AnyTone AT-D890UV that runs directly in the browser. A wizard creates channels, zones, and DMR and APRS settings.' },
-      { id: 'aprs', title: 'APRS', status: 'In preparation', text: 'Basics of the Automatic Packet Reporting System, radio settings and tips for operation.' },
+      { id: 'anyway', title: 'Anyway', status: 'Alpha', text: 'Programming software in the browser for the AnyTone AT-D890UV, now also for Icom ID-52 PLUS and ID-50 and Radtel RT-950 PRO (SPARK). A wizard puts together channels and zones.' },
+      { id: 'aprs', title: 'APRS', status: 'Online', text: 'Much more than dots on a map: messages, weather and SOTA spots, plus path and interval, and the real traffic in Austria on a map.' },
       { id: 'exam', title: 'Exam trainer', status: 'Alpha', text: 'Learning cards, exam simulation and games for the amateur radio exam in Austria, classes 3 and 4 – in the browser, no sign-up. In German.' },
-      { id: 'about', title: 'About me', status: 'Online', text: 'The person behind the call sign: emergency communication, APRS messaging, my station and the AnyTone in everyday use.' },
+      { id: null, title: 'UKW Atlas OE', status: 'In preparation', text: 'A new project in the making. More soon.' },
     ],
   },
 } as const;
@@ -36,20 +36,24 @@ const t = T[lang];
   <p class="lead">{t.lead}</p>
 
   <div class="grid">
-    {t.projects.map((p) => (
-      <a class="card project" href={ROUTES[p.id][lang]}>
-        <span class="label">{p.status}</span>
-        <h2>{p.title}</h2>
-        <p>{p.text}</p>
-      </a>
-    ))}
+    {/* A project without a page yet (id: null) is shown as a plain card, not as a link */}
+    {t.projects.map((p) => {
+      const Tag = p.id ? 'a' : 'div';
+      return (
+        <Tag class="card project" href={p.id ? ROUTES[p.id][lang] : undefined}>
+          <span class="label">{p.status}</span>
+          <h2>{p.title}</h2>
+          <p>{p.text}</p>
+        </Tag>
+      );
+    })}
   </div>
 </Base>
 
 <style>
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 0.9rem; margin-top: 2rem; }
   .project { display: block; color: var(--text); text-decoration: none; transition: border-color 0.15s, background 0.15s; }
-  .project:hover { border-color: var(--accent-line); background: var(--accent-soft); }
+  a.project:hover { border-color: var(--accent-line); background: var(--accent-soft); }
   .project h2 { margin: 0.35rem 0 0.4rem; font-size: 1.1rem; padding: 0; color: var(--accent); }
   .project p { margin: 0; color: var(--muted); font-size: 0.95rem; }
 </style>
