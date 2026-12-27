@@ -2,7 +2,7 @@
 layout: ../../layouts/Page.astro
 page: privacy
 title: Privacy
-description: Privacy policy for www.oe2pdr.org, Anyway and AFU-Trainer.
+description: Privacy policy for www.oe2pdr.org, Anyway, AFU-Trainer and UKW Atlas OE.
 ---
 
 <span class="label">Legal</span>
@@ -12,7 +12,7 @@ description: Privacy policy for www.oe2pdr.org, Anyway and AFU-Trainer.
 <p class="note">This is a translation for your convenience. The <a href="/datenschutz/">German version</a> is legally
 binding.</p>
 
-Protecting your data matters to me. This website, Anyway and AFU-Trainer work without cookies, tracking, advertising or analytics.
+Protecting your data matters to me. This website, Anyway, AFU-Trainer and UKW Atlas OE work without cookies, tracking, advertising or analytics.
 No external fonts or scripts are loaded.
 
 ## Controller
@@ -22,7 +22,7 @@ Email: [peter@oe2pdr.org](mailto:peter@oe2pdr.org)
 
 ## Hosting (GitHub Pages)
 
-This website, Anyway and AFU-Trainer are delivered via GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street,
+This website, Anyway, AFU-Trainer and UKW Atlas OE are delivered via GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street,
 San Francisco, CA 94107, USA. When you visit, GitHub processes technically necessary connection data, in particular
 your IP address, date and time and the requested page, in order to deliver the pages and keep the service secure.
 I do not receive this data myself.
@@ -38,6 +38,16 @@ AFU-Trainer (trainer.oe2pdr.org) stores your settings (e.g. licence class) and y
 in your browser**. This data is not transmitted to me or anyone else; there is no account. You create and transfer a
 backup file yourself if you wish. You can delete everything in the app under *Einstellungen → Alles auf diesem Gerät
 löschen* or in your browser settings. AFU-Trainer does not request data from third parties.
+
+## Data in your browser (UKW Atlas OE)
+
+UKW Atlas OE (ukw.oe2pdr.org) stores your selection, the last chosen place, your saved places and, if you wish, the offline
+maps **only locally in your browser**. It uses your location only when you tap the location button and allow it in the
+browser. Propagation is calculated on your own device. Your location and places are not transmitted to me or anyone else.
+
+Without the offline maps, the app loads the parts of the map you are looking at from GitHub Pages. These requests roughly show which
+area you are viewing. With the offline maps there are no such requests. You can delete the maps in the app and everything else in
+your browser settings.
 
 ## Data in your browser (Anyway)
 

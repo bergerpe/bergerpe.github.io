@@ -2,14 +2,14 @@
 layout: ../layouts/Page.astro
 page: privacy
 title: Datenschutz
-description: Datenschutzerklärung für www.oe2pdr.org, Anyway und den AFU-Trainer.
+description: Datenschutzerklärung für www.oe2pdr.org, Anyway, den AFU-Trainer und den UKW Atlas OE.
 ---
 
 <span class="label">Rechtliches</span>
 
 # Datenschutzerklärung
 
-Der Schutz deiner Daten ist mir wichtig. Diese Website, Anyway und der AFU-Trainer kommen ohne Cookies, ohne Tracking, ohne
+Der Schutz deiner Daten ist mir wichtig. Diese Website, Anyway, der AFU-Trainer und der UKW Atlas OE kommen ohne Cookies, ohne Tracking, ohne
 Werbung und ohne Analysedienste aus. Es werden keine externen Schriften oder Skripte nachgeladen.
 
 ## Verantwortlicher
@@ -19,7 +19,7 @@ E-Mail: [peter@oe2pdr.org](mailto:peter@oe2pdr.org)
 
 ## Hosting (GitHub Pages)
 
-Diese Website, Anyway und der AFU-Trainer werden über GitHub Pages ausgeliefert, einen Dienst der GitHub, Inc., 88 Colin P. Kelly Jr.
+Diese Website, Anyway, der AFU-Trainer und der UKW Atlas OE werden über GitHub Pages ausgeliefert, einen Dienst der GitHub, Inc., 88 Colin P. Kelly Jr.
 Street, San Francisco, CA 94107, USA. Beim Aufruf verarbeitet GitHub technisch notwendige Verbindungsdaten,
 insbesondere die IP-Adresse, Datum und Uhrzeit sowie die abgerufene Seite, um die Seiten auszuliefern und die
 Sicherheit des Dienstes zu gewährleisten. Ich selbst erhalte diese Daten nicht.
@@ -46,6 +46,17 @@ Lernfortschritt **nur lokal in deinem Browser**. Diese Daten werden nicht an mic
 Konto. Eine Sicherungsdatei erstellst und überträgst du auf Wunsch selbst. Löschen kannst du alles in der App unter
 *Einstellungen → Alles auf diesem Gerät löschen* oder über die Browsereinstellungen. Der AFU-Trainer fragt keine
 Daten bei Dritten ab.
+
+## Daten im Browser (UKW Atlas OE)
+
+Der UKW Atlas OE (ukw.oe2pdr.org) speichert deine Auswahl, den zuletzt gewählten Ort, deine gemerkten Orte und auf Wunsch die
+Offline-Karten **nur lokal in deinem Browser**. Deinen Standort verwendet er nur, wenn du auf den Standortknopf tippst und
+es im Browser erlaubst. Die Ausbreitung rechnet dein Gerät selbst. Standort und Orte werden nicht an mich oder
+Dritte übertragen.
+
+Ohne Offline-Karten lädt die App die Kartenteile, die du gerade ansiehst, von GitHub Pages. Aus diesen Abrufen lässt sich
+ungefähr erkennen, welche Gegend du betrachtest. Mit den Offline-Karten fallen diese Abrufe weg. Löschen kannst du die Karten in
+der App, alles Übrige über die Browsereinstellungen.
 
 ## Abrufe bei Drittanbietern (nur auf Knopfdruck)
 
