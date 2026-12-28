@@ -21,9 +21,9 @@ dort, wo es kein Netz gibt.
 
 <figure class="bilder">
 <div>
-<img src="/ukw-atlas/relais.webp" width="780" height="1720" alt="Karte von Innsbruck mit Linien zu sechs erreichbaren Relaisstandorten, darunter die Liste mit Frequenzen" loading="lazy">
-<img src="/ukw-atlas/ausbreitung.webp" width="780" height="1720" alt="Karte rund um den Schafberg, eingefärbt nach der Reichweite vom Gipfel" loading="lazy">
-<img src="/ukw-atlas/link-profil.webp" width="780" height="1720" alt="Geländeschnitt vom Schafberg 24 km nach Westen mit Sichtlinie und Fresnelzone" loading="lazy">
+<img src="/bilder/ukw-atlas/relais.webp" width="780" height="1720" alt="Karte von Innsbruck mit Linien zu sechs erreichbaren Relaisstandorten, darunter die Liste mit Frequenzen" loading="lazy">
+<img src="/bilder/ukw-atlas/ausbreitung.webp" width="780" height="1720" alt="Karte rund um den Schafberg, eingefärbt nach der Reichweite vom Gipfel" loading="lazy">
+<img src="/bilder/ukw-atlas/link-profil.webp" width="780" height="1720" alt="Geländeschnitt vom Schafberg 24 km nach Westen mit Sichtlinie und Fresnelzone" loading="lazy">
 </div>
 <figcaption>Relais in Innsbruck, Ausbreitung vom Schafberg, Geländeschnitt vom Schafberg nach Westen. Karte: © OpenStreetMap-Mitwirkende, Gelände © BEV (CC BY 4.0), ESA WorldCover, Copernicus. Relais: ÖVSV (CC BY 4.0).</figcaption>
 </figure>
