@@ -21,9 +21,9 @@ where there is no network. The app is in German.
 
 <figure class="bilder">
 <div>
-<img src="/ukw-atlas/relais.webp" width="780" height="1720" alt="Map of Innsbruck with lines to six reachable repeater sites and a list of frequencies below" loading="lazy">
-<img src="/ukw-atlas/ausbreitung.webp" width="780" height="1720" alt="Map around the Schafberg, coloured by range from the summit" loading="lazy">
-<img src="/ukw-atlas/link-profil.webp" width="780" height="1720" alt="Terrain section from the Schafberg 24 km to the west with line of sight and Fresnel zone" loading="lazy">
+<img src="/bilder/ukw-atlas/relais.webp" width="780" height="1720" alt="Map of Innsbruck with lines to six reachable repeater sites and a list of frequencies below" loading="lazy">
+<img src="/bilder/ukw-atlas/ausbreitung.webp" width="780" height="1720" alt="Map around the Schafberg, coloured by range from the summit" loading="lazy">
+<img src="/bilder/ukw-atlas/link-profil.webp" width="780" height="1720" alt="Terrain section from the Schafberg 24 km to the west with line of sight and Fresnel zone" loading="lazy">
 </div>
 <figcaption>Repeaters in Innsbruck, propagation from the Schafberg, terrain section from the Schafberg to the west. Map: © OpenStreetMap contributors, terrain © BEV (CC BY 4.0), ESA WorldCover, Copernicus. Repeaters: ÖVSV (CC BY 4.0).</figcaption>
 </figure>
