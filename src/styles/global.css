@@ -119,6 +119,15 @@ td:first-child { font-family: var(--mono); white-space: nowrap; }
 .bars .val { white-space: nowrap; font-size: 0.9rem; margin-right: -3.6rem; }
 .bars .foot { color: var(--muted); font-size: 0.85rem; margin: 0.7em 0 0; }
 @media (max-width: 640px) { .bars .bar { grid-template-columns: 1fr; gap: 0.25rem; } }
+/* Handybilder nebeneinander, am Handy zum Wischen */
+.bilder { margin: 1.4em 0; }
+.bilder > div { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem; }
+.bilder img { display: block; width: 100%; border: 1px solid var(--border); border-radius: 12px; }
+.bilder figcaption { color: var(--muted); font-size: 0.85rem; margin-top: 0.7em; }
+@media (max-width: 640px) {
+  .bilder > div { grid-template-columns: repeat(3, 74%); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 0.4rem; }
+  .bilder img { scroll-snap-align: start; }
+}
 details summary { cursor: pointer; color: var(--accent); margin-bottom: 0.6em; }
 .karte { margin: 1.4em 0; }
 .karte canvas { display: block; width: 100%; aspect-ratio: 1.9; background: #0a1311; border-radius: 8px; }

@@ -12,7 +12,7 @@ const description = desc ?? t.defaultDescription;
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const groups: { label: string; pages: PageId[] }[] = [
   { label: t.groups.overview, pages: ['home'] },
-  { label: t.groups.projects, pages: ['anyway', 'aprs', 'exam'] },
+  { label: t.groups.projects, pages: ['anyway', 'aprs', 'atlas', 'exam'] },
   { label: t.groups.person, pages: ['about', 'contact'] },
 ];
 const href = (id: PageId) => ROUTES[id][lang];
