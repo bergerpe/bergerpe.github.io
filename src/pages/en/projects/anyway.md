@@ -2,7 +2,7 @@
 layout: ../../../layouts/Page.astro
 page: anyway
 title: Anyway
-description: Anyway programs the AnyTone AT-D890UV directly in the browser and creates files for Icom ID-52 PLUS, ID-50 and Radtel RT-950 PRO with SPARK.
+description: Anyway programs the AnyTone AT-D890UV directly in the browser and creates files for Icom ID-52 PLUS, ID-50 and analogue radios (CHIRP CSV).
 ---
 
 <span class="label">Project · Alpha</span>
@@ -13,7 +13,7 @@ Programming software for the **AnyTone AT-D890UV** that runs in the browser – 
 installation and no drivers. The app is available in English and German. A wizard guides you in a few steps to a complete amateur radio configuration and
 writes it to the radio.
 
-**New:** for the **Icom ID-52 PLUS** and **ID-50** and the **Radtel RT-950 PRO with SPARK firmware**, Anyway creates files
+**New:** for the **Icom ID-52 PLUS** and **ID-50** and for analogue radios in **CHIRP format**, Anyway creates files
 that you import yourself.
 
 <a class="button primary" href="https://anyway.oe2pdr.org">Open Anyway</a>
@@ -24,7 +24,7 @@ test changes on the radio. Anyway stays online and usable; I am still happy to r
 
 <p class="note"><strong>Alpha version.</strong> Reading and writing work and have been tested on the radio. Before
 every write, Anyway saves the previous state as an undo file. Use at your own risk; feedback and bug reports are
-very welcome. The files for Icom and Radtel are new and not yet tested on every radio: please back up your radio before
+very welcome. The files for Icom and CHIRP are new and not yet tested on every radio: please back up your radio before
 importing.</p>
 
 ## What Anyway does
@@ -106,11 +106,13 @@ Keep the backup and the undo files. For now, they can be written back with the c
 `tools/anytone_write.py` from the source code; restoring from within the app is planned. Bug reports are welcome –
 ideally with a short description, the radio model and the firmware version.
 
-## Icom and Radtel
+## Icom and CHIRP
 
 - **Icom ID-52 PLUS and ID-50:** two files for the microSD card. The memory channels (FM and D-STAR) are sorted into groups,
   the repeater list contains positions for "Near Repeater". The import replaces the whole repeater list in the radio.
-- **Radtel RT-950 PRO (SPARK):** a channel backup for Spark Studio. You enter the group names there yourself.
+- **Analogue radios (CHIRP CSV):** one file with all channels and one for each group. The format is read by
+  [CHIRP](https://chirpmyradio.com) and the tools of the alternative firmwares for the Radtel RT-950 PRO, such as
+  [Ferrite](https://ferritefw.dev) and SPARK.
 
 The result page of the wizard explains step by step how to get the files into the radio.
 

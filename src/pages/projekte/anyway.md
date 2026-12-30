@@ -2,7 +2,7 @@
 layout: ../../layouts/Page.astro
 page: anyway
 title: Anyway
-description: Anyway programmiert das AnyTone AT-D890UV direkt im Browser und erstellt Dateien für Icom ID-52 PLUS, ID-50 und Radtel RT-950 PRO mit SPARK.
+description: Anyway programmiert das AnyTone AT-D890UV direkt im Browser und erstellt Dateien für Icom ID-52 PLUS, ID-50 und analoge Geräte (CHIRP-CSV).
 ---
 
 <span class="label">Projekt · Alpha</span>
@@ -13,7 +13,7 @@ Programmiersoftware für das **AnyTone AT-D890UV**, die im Browser läuft – un
 Installation und ohne Treiber. Die App gibt es auf Deutsch und Englisch. Ein Assistent führt in wenigen Schritten zu einer fertigen Konfiguration für den
 Amateurfunk und schreibt sie ins Funkgerät.
 
-**Neu:** Für **Icom ID-52 PLUS** und **ID-50** sowie das **Radtel RT-950 PRO mit SPARK-Firmware** erstellt Anyway Dateien, die
+**Neu:** Für **Icom ID-52 PLUS** und **ID-50** sowie für analoge Geräte im **CHIRP-Format** erstellt Anyway Dateien, die
 du selbst importierst.
 
 <a class="button primary" href="https://anyway.oe2pdr.org">Anyway öffnen</a>
@@ -24,7 +24,7 @@ keine Änderungen am Gerät. Anyway bleibt online und nutzbar; Fehlerberichte ne
 
 <p class="note"><strong>Alpha-Version.</strong> Lesen und Schreiben funktionieren und sind am Gerät geprüft. Vor jedem
 Schreiben sichert Anyway den bisherigen Stand als Rückgängig-Datei. Die Benutzung erfolgt auf eigene Verantwortung;
-über Rückmeldungen und Fehlerberichte freue ich mich. Die Dateien für Icom und Radtel sind neu und noch nicht an jedem
+über Rückmeldungen und Fehlerberichte freue ich mich. Die Dateien für Icom und CHIRP sind neu und noch nicht an jedem
 Gerät getestet: Bitte sichere dein Gerät vor dem Import.</p>
 
 ## Was Anyway kann
@@ -105,11 +105,13 @@ Bewahre die Sicherung und die Rückgängig-Dateien auf. Zurückschreiben lassen 
 Kommandozeilenwerkzeug `tools/anytone_write.py` aus dem Quellcode; in der App selbst ist das geplant. Fehlerberichte
 sind willkommen – am besten mit einer kurzen Beschreibung, dem Gerätemodell und der Firmware-Version.
 
-## Icom und Radtel
+## Icom und CHIRP
 
 - **Icom ID-52 PLUS und ID-50:** zwei Dateien für die microSD-Karte. Die Speicherkanäle (FM und D-STAR) kommen in Gruppen,
   die Repeaterliste enthält Standorte für „Near Repeater“. Der Import ersetzt die ganze Repeaterliste im Gerät.
-- **Radtel RT-950 PRO (SPARK):** eine Kanalsicherung für Spark Studio. Die Gruppennamen trägst du dort selbst ein.
+- **Analoge Geräte (CHIRP-CSV):** eine Datei mit allen Kanälen und je Gruppe eine eigene. Das Format lesen
+  [CHIRP](https://chirpmyradio.com) und die Programme der alternativen Firmwares für das Radtel RT-950 PRO, etwa
+  [Ferrite](https://ferritefw.dev) und SPARK.
 
 Wie die Dateien ins Gerät kommen, steht Schritt für Schritt auf der Ergebnisseite des Assistenten.
 
